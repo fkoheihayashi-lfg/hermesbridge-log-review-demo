@@ -1,0 +1,46 @@
+{
+  "status_transition": "FAIL -> PASS",
+  "duration_delta_ms": -1500,
+  "baseline": {
+    "file": "samples/baseline.log",
+    "sha256": "c67e32fbe9736df0f8b1971444fa528fb102ca6d5c219cfb616cfc7b42583db3",
+    "run_id": {
+      "value": "sample-a",
+      "line": 1
+    },
+    "status": {
+      "value": "FAIL",
+      "line": 2
+    },
+    "duration_ms": {
+      "value": 3500,
+      "line": 3
+    },
+    "errors": {
+      "value": null,
+      "line": null
+    },
+    "completed_line": 4
+  },
+  "later": {
+    "file": "samples/late.log",
+    "sha256": "4822f437184f75b27c09295bb0076b802b3c58230bc1d2635406dfeed4a41359",
+    "run_id": {
+      "value": "sample-b",
+      "line": 1
+    },
+    "status": {
+      "value": "PASS",
+      "line": 2
+    },
+    "duration_ms": {
+      "value": 2000,
+      "line": 3
+    },
+    "errors": {
+      "value": 0,
+      "line": 4
+    },
+    "completed_line": 5
+  }
+}

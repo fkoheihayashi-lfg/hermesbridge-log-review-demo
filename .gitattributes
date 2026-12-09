@@ -1,0 +1,2 @@
+samples/*.log text eol=lf
+samples/*.json text eol=lf
