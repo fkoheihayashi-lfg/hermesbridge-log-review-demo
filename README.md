@@ -32,3 +32,7 @@ python3 -m unittest discover -s tests -v
 The log format uses UTF-8 and LF line endings, with `run_id`, `status` (`PASS` or `FAIL`), `duration_ms`, optional `errors`, and a final `completed: yes` line. A valid comparison exits `0` even when a run's verdict is `FAIL`. An invalid input exits `2`, writes a diagnostic to stderr, and leaves stdout empty.
 
 The regression tests cover the comparison, the distinction between zero and unrecorded, rejection of malformed or incomplete input, and traceability to the sample bytes. Production integrations and other log formats are outside the verified scope. All examples are synthetic. [Regression tests](tests/test_log_review.py)
+
+## Safe sharing
+
+Use the included synthetic logs. The report is not a redaction tool: it includes input paths and run IDs, and errors can print input paths too. Prefer the example command with relative paths and review stdout and stderr before sharing. The SHA-256 binds the result to the input bytes; it does not authenticate the log producer or prove the underlying build succeeded.
