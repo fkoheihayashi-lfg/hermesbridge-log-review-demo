@@ -1,5 +1,11 @@
 # HermesBridge Log Review Demo
 
+Portfolio project by **Kohei Hayashi**.
+
+![Synthetic build logs compared: fail to pass, with unrecorded errors distinct from zero.](docs/demo.png)
+
+*Rendered from the offline demo output; not a screenshot of the native app.*
+
 A local CLI that compares a fixed build log with a later arrival and shows the evidence behind the result. The included example moves from **FAIL to PASS**, finishes **1.5 seconds faster**, and goes from **no error count recorded** to **0 errors recorded**.
 
 ## Why I built it
